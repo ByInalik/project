@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoVoz | Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+      HEADER — Copia este bloque IGUAL en todas las páginas
+      Solo cambia el class="activo" al enlace de la página actual
+      ============================================================ -->
+  <header class="header">
+    <div class="header-logo">
+      <a href="./INDEX~1.HTM"><img src="../Public/Logo Ecovoz.jpg" alt="Logo EcoVoz" class="logo-img"></a>
+    </div>
+
+    <!-- Botón hamburguesa — JavaScript lo activará en la próxima sesión -->
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-menu" class="nav-menu">
+      <a href="INDEX~1.HTM">Inicio</a>
+      <a href="REPORT~1.HTM">Reportes</a>
+      <a href="NOSOTR~1.HTM">Nosotros</a>
+      <a href="CONTAC~1.HTM" class="activo">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page header -->
+    <div class="page-header">
+      <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+      <h1>Contáctanos</h1>
+      <p>Estamos aquí para escucharte. Envíanos tus dudas, reportes institucionales o sugerencias.</p>
+    </div>
+
+    <!-- --------------------------------------------------------
+         SECCIÓN CONTACTO — Grid 2 columnas
+         Formulario + Datos de contacto (1 col)
+         -------------------------------------------------------- -->
+    <section class="seccion-contacto">
+
+      <!-- Formulario de contacto optimizado para validación JS -->
+      <form id="form-contacto" class="form-contacto" novalidate>
+        <h2>Envíanos un mensaje</h2>
+        <p>Todos los campos marcados con * son obligatorios.</p>
+
+        <div class="campo">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text"
+                 id="nombre"
+                 name="nombre"
+                 placeholder="Tu nombre y apellido"
+                 autocomplete="name"
+                 required>
+          <span class="error" id="error-nombre"></span>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico *</label>
+          <input type="email"
+                 id="email"
+                 name="email"
+                 placeholder="tucorreo@ejemplo.com"
+                 autocomplete="email"
+                 required>
+          <span class="error" id="error-email"></span>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Teléfono (opcional)</label>
+          <input type="tel"
+                 id="telefono"
+                 name="telefono"
+                 placeholder="300 000 0000"
+                 autocomplete="tel">
+          <span class="error" id="error-telefono"></span>
+        </div>
+
+        <!-- Asuntos adaptados a la naturaleza del proyecto EcoVoz -->
+        <div class="campo">
+          <label for="asunto">Asunto *</label>
+          <select id="asunto" name="asunto" required>
+            <option value="">-- Selecciona un asunto --</option>
+            <option value="reporte">Soporte con un Reporte Ambiental</option>
+            <option value="institucional">Alianza Institucional / Alcaldías</option>
+            <option value="soporte">Problemas técnicos con la Plataforma</option>
+            <option value="voluntariado">Quiero ser Voluntario / Guardián</option>
+            <option value="otro">Otro motivo</option>
+          </select>
+          <span class="error" id="error-asunto"></span>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    placeholder="Escribe detalladamente tu consulta aquí..."
+                    required></textarea>
+          <span class="error" id="error-mensaje"></span>
+        </div>
+
+        <button type="submit" class="btn-enviar">
+          Enviar mensaje →
+        </button>
+
+        <!-- Mensaje de éxito — Oculto por defecto, JS lo controlará -->
+        <div id="form-exito" style="display:none; background:#064e3b; border:1px solid #059669; border-radius:8px; padding:16px; color:#a7f3d0; font-weight:600; margin-top: 15px;">
+          ✅ ¡Mensaje enviado con éxito! El equipo de EcoVoz se contactará contigo pronto.
+        </div>
+
+      </form>
+
+      <!-- Columna de datos de contacto -->
+      <aside class="datos-contacto">
+
+        <div class="dato-item">
+          <span class="dato-icono">📍</span>
+          <div>
+            <h4>Dirección de Operaciones</h4>
+            <p>Calle 7 # 8-30<br>Garzón, Huila, Colombia</p>
+          </div>
+        </div>
+
+        <div class="dato-item">
+          <span class="dato-icono">📞</span>
+          <div>
+            <h4>Línea de Atención</h4>
+            <p>+57 300 000 0000<br>8 am – 6 pm · Lun a Sáb</p>
+          </div>
+        </div>
+
+        <div class="dato-item">
+          <span class="dato-icono">✉️</span>
+          <div>
+            <h4>Correos Electrónicos</h4>
+            <p>contacto@ecovoz.org<br>soporte@ecovoz.org</p>
+          </div>
+        </div>
+
+        <div class="dato-item">
+          <span class="dato-icono">📱</span>
+          <div>
+            <h4>Comunidad Digital</h4>
+            <p>
+              <a href="#" style="display:block; margin-bottom:4px;">Instagram</a>
+              <a href="#" style="display:block; margin-bottom:4px;">Facebook</a>
+              <a href="#">WhatsApp Comunitario</a>
+            </p>
+          </div>
+        </div>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+      FOOTER — Copia este bloque IGUAL en todas las páginas
+      ============================================================ -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-marca">
+        <span class="logo-icono">🌱</span>
+        <span class="logo-texto">EcoVoz</span>
+        <p>Tecnología y ciudadanía unidas para la protección del medio ambiente.</p>
+      </div>
+      <nav class="footer-nav">
+        <h4>Páginas</h4>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p>📍 Garzón, Huila - Colombia</p>
+        <p>📞 +57 300 000 0000</p>
+        <p>✉️ soporte@ecovoz.org</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 EcoVoz — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+</body>
+</html>

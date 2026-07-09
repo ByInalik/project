@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoVoz | Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+      HEADER — Copia este bloque IGUAL en todas las páginas
+      Solo cambia el class="activo" al enlace de la página actual
+      ============================================================ -->
+  <header class="header">
+    <div class="header-logo">
+      <a href="./INDEX~1.HTM"><img src="../Public/Logo Ecovoz.jpg" alt="Logo EcoVoz" class="logo-img"></a>
+    </div>
+
+    <!-- Botón hamburguesa — JavaScript lo activará en la próxima sesión -->
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-menu" class="nav-menu">
+      <a href="INDEX~1.HTM" class="activo">Inicio</a>
+      <a href="REPORT~1.HTM">Reportes</a>
+      <a href="NOSOTR~1.HTM">Nosotros</a>
+      <a href="CONTAC~1.HTM">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+      MAIN — Contenido único de esta página
+      ============================================================ -->
+  <main>
+
+    <!-- --------------------------------------------------------
+         HERO & SLIDER — Carrusel de imágenes de EcoVoz
+         Cumple el requerimiento de al menos 3 imágenes
+         -------------------------------------------------------- -->
+    <section class="hero-slider" id="hero">
+      <div class="slider-contenedor">
+        <!-- Imagen 1 -->
+        <div class="slide activo" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1200&auto=format&fit=crop&q=80');">
+          <div class="hero-contenido">
+            <h1>Haz escuchar tu<br><span class="hero-destacado">EcoVoz</span></h1>
+            <p>EcoVoz nace de la necesidad de cada una de las personas que no saben dónde o cómo reportar incidentes ambientales.</p>
+            <div class="hero-acciones">
+              <a href="productos.html" class="btn btn-primario">Reportar Incidente</a>
+              <a href="nosotros.html" class="btn btn-secundario">Conócenos</a>
+            </div>
+          </div>
+        </div>
+        <!-- Imagen 2 -->
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1200&auto=format&fit=crop&q=80');">
+          <div class="hero-contenido">
+            <h1>Geolocalización<br><span class="hero-destacado">En Tiempo Real</span></h1>
+            <p>Mapea basureros satélite, vertederos ilegales o zonas de deforestación para alertar a las autoridades.</p>
+            <div class="hero-acciones">
+              <a href="productos.html" class="btn btn-primario">Explorar Mapa</a>
+            </div>
+          </div>
+        </div>
+        <!-- Imagen 3 -->
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&auto=format&fit=crop&q=80');">
+          <div class="hero-contenido">
+            <h1>Comunidad activa por el<br><span class="hero-destacado">Medio Ambiente</span></h1>
+            <p>Únete a la red de guardianes ecológicos y genera un impacto real en tu comunidad local.</p>
+            <div class="hero-acciones">
+              <a href="contacto.html" class="btn btn-primario">Únete Ahora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Controles del Slider -->
+      <button class="slider-control prev" aria-label="Anterior">&#10094;</button>
+      <button class="slider-control next" aria-label="Siguiente">&#10095;</button>
+    </section>
+
+    <!-- --------------------------------------------------------
+        DESTACADOS — Módulos y herramientas principales de EcoVoz
+      -------------------------------------------------------- -->
+    <section class="seccion-tarjetas" id="destacados">
+      <div class="seccion-header">
+        <h2>Nuestras Herramientas y Servicios</h2>
+        <p>Soluciones digitales diseñadas para el monitoreo, reporte y mitigación del daño ambiental.</p>
+      </div>
+
+      <div class="grid-tarjetas" id="grid-tarjetas">
+
+        <!-- Tarjeta 1: Sistema de Reportes -->
+        <article class="tarjeta" data-id="1">
+          <img src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?w=400&h=250&fit=crop&q=80" alt="Reporte Ciudadano" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Reporte Ciudadano</h3>
+            <p class="tarjeta-desc">Genera alertas sobre contaminación, vertederos ilegales o daños forestales de manera ágil.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Herramienta</span>
+              <button class="btn-accion">Acceder</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Mapa de Calor -->
+        <article class="tarjeta" data-id="2">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=400&h=250&fit=crop&q=80" alt="Mapa de Calor Ambiental" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Mapa de Calor</h3>
+            <p class="tarjeta-desc">Visualiza las zonas geográficas con mayor índice de afectaciones reportadas en tiempo real.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Visualizador</span>
+              <button class="btn-accion">Ver Mapa</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Dashboard de Analíticas -->
+        <article class="tarjeta" data-id="3">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop&q=80" alt="Estadísticas Ecológicas" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Estadísticas y Datos</h3>
+            <p class="tarjeta-desc">Gráficas e indicadores clave sobre la resolución y estado de los incidentes gestionados.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Módulo Pro</span>
+              <button class="btn-accion">Analizar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4: Notificaciones de Emergencia -->
+        <article class="tarjeta" data-id="4">
+          <img src="https://images.unsplash.com/photo-1578986568309-707ef1017f69?q=80&w=2671&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Alertas Tempranas" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Alertas Tempranas</h3>
+            <p class="tarjeta-desc">Recibe avisos inmediatos ante contingencias ambientales críticas en tu localidad.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Automatización</span>
+              <button class="btn-accion">Configurar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 5: Gestión de Entidades -->
+        <article class="tarjeta" data-id="5">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop&q=80" alt="Conexión Gubernamental" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Enlace Institucional</h3>
+            <p class="tarjeta-desc">Canal directo para que entes reguladores descarguen evidencias y actúen oportunamente.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Corporativo</span>
+              <button class="btn-accion">Conectar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 6: Consultoría de Impacto -->
+        <article class="tarjeta" data-id="6">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=400&h=250&fit=crop&q=80" alt="Educación Ambiental" class="tarjeta-img">
+          <div class="tarjeta-info">
+            <h3 class="tarjeta-nombre">Capacitación Verde</h3>
+            <p class="tarjeta-desc">Formación técnica y talleres comunitarios sobre normativas y buenas prácticas ambientales.</p>
+            <div class="tarjeta-pie">
+              <span class="tarjeta-precio">Servicio</span>
+              <button class="btn-accion">Saber más</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="seccion-cta">
+        <a href="productos.html" class="btn btn-primario">Explorar todo nuestro ecosistema</a>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------
+         SECCIÓN ABOUT (mini) — breve presentación EcoVoz
+         -------------------------------------------------------- -->
+    <section class="seccion-about" id="about">
+      <div class="about-texto">
+        <h2>¿Qué es EcoVoz?</h2>
+        <p>Somos una plataforma tecnológica comprometida con la preservación del entorno. Facilitamos un puente directo entre la voz de la comunidad y las entidades competentes para solucionar crisis ecológicas locales de forma transparente y medible.</p>
+        <a href="nosotros.html" class="btn btn-secundario">Conoce más</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-numero">+1.2k</span>
+          <span class="stat-label">Reportes Resueltos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">15</span>
+          <span class="stat-label">Alcaldías y Entidades</span>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">+5k</span>
+          <span class="stat-label">Usuarios Activos</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+      FOOTER — Estilo limpio y profesional adaptado a la marca EcoVoz
+      ============================================================ -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-marca">
+        <span class="logo-icono">🌱</span>
+        <span class="logo-texto">EcoVoz</span>
+        <p>Tecnología y ciudadanía unidas para la protección del medio ambiente.</p>
+      </div>
+      <nav class="footer-nav">
+        <h4>Páginas</h4>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p>📍 Garzón, Huila - Colombia</p>
+        <p>📞 +57 300 000 0000</p>
+        <p>✉️ soporte@ecovoz.org</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; EcoVoz</p>
+    </div>
+  </footer>
+
+</body>
+</html>

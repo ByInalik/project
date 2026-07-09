@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoVoz | Nosotros</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+      HEADER — Copia este bloque IGUAL en todas las páginas
+      Solo cambia el class="activo" al enlace de la página actual
+      ============================================================ -->
+  <header class="header">
+    <div class="header-logo">
+      <a href="./INDEX~1.HTM"><img src="../Public/Logo Ecovoz.jpg" alt="Logo EcoVoz" class="logo-img"></a>
+    </div>
+
+    <!-- Botón hamburguesa — JavaScript lo activará en la próxima sesión -->
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-menu" class="nav-menu">
+      <a href="INDEX~1.HTM">Inicio</a>
+      <a href="REPORT~1.HTM">Reportes</a>
+      <a href="NOSOTR~1.HTM" class="activo">Nosotros</a>
+      <a href="CONTAC~1.HTM">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page header -->
+    <div class="page-header">
+      <p class="breadcrumb"><a href="index.html">Inicio</a> / Nosotros</p>
+      <h1>Quiénes somos</h1>
+      <p>Conoce la historia, el equipo y los valores que impulsan a EcoVoz.</p>
+    </div>
+
+    <!-- --------------------------------------------------------
+         MISIÓN Y VISIÓN — Grid de 2 columnas (Flexbox/Grid)
+         -------------------------------------------------------- -->
+    <section class="seccion-mision">
+      <div class="mision-texto">
+        <h2>Nuestra historia</h2>
+        <p>EcoVoz nació en Garzón, Huila, como una respuesta directa a una problemática silenciosa pero crítica: la falta de canales efectivos y centralizados para que los ciudadanos reporten incidentes que afectan de forma directa a nuestro medio ambiente.</p>
+        <p>Entendiendo que la tecnología es un puente indispensable para la acción social, diseñamos un ecosistema digital que empodera a las comunidades, permitiéndoles mapear vertederos ilegales, deforestación y contaminación, logrando un impacto real y transparente.</p>
+        <a href="contacto.html" class="btn btn-primario" style="margin-top:8px;">Contáctanos</a>
+      </div>
+      <div class="mision-valores">
+        <div class="valor">
+          <h3>🎯 Misión</h3>
+          <p>Ofrecer una plataforma tecnológica accesible y transparente que permita a los ciudadanos visibilizar incidentes ambientales, conectando de manera efectiva la voz de la comunidad con las entidades pertinentes para su mitigación.</p>
+        </div>
+        <div class="valor">
+          <h3>🚀 Visión</h3>
+          <p>Para el año 2031, consolidarnos como la plataforma de reporte y analítica ambiental líder en la región del Huila, expandiendo nuestro modelo a nivel nacional y promoviendo ciudades más sostenibles y participativas.</p>
+        </div>
+        <div class="valor">
+          <h3>💎 Valores</h3>
+          <p>Transparencia en la gestión de datos, Compromiso con el entorno natural, Innovación tecnológica y Colaboración comunitaria activa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------
+         EQUIPO — Grid de tarjetas con Flexbox interno
+         -------------------------------------------------------- -->
+    <section class="seccion-equipo">
+      <div class="seccion-header">
+        <h2>Nuestro equipo</h2>
+        <p>Las mentes técnicas e innovadoras detrás de EcoVoz</p>
+      </div>
+
+      <div class="grid-equipo">
+
+        <!-- Integrante 1 -->
+        <div class="miembro">
+          <div class="miembro-avatar-placeholder"><img src="../Public/Luffy.jpg" alt="luffy"></div>
+          <h3>Andres Steven Lopez</h3>
+          <span class="cargo">Desarrollador Full-Stack & UI Designer</span>
+          <p>Encargado de la arquitectura de la interfaz de usuario, diseño de la experiencia digital visual moderna y optimización del rendimiento frontend.</p>
+        </div>
+
+        <!-- Integrante 2 -->
+        <div class="miembro">
+          <div class="miembro-avatar-placeholder"><img src="../Public/Finn.jpg" alt="finn"></div>
+          <h3>Michael Hernandez</h3>
+          <span class="cargo">Desarrollador Full-Stack & Analista</span>
+          <p>Especialista en estructuración lógica de datos, diagramación, gestión de requerimientos institucionales y flujos de procesos del sistema.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+      FOOTER — Copia este bloque IGUAL en todas las páginas
+      ============================================================ -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-marca">
+        <span class="logo-icono">🌱</span>
+        <span class="logo-texto">EcoVoz</span>
+        <p>Tecnología y ciudadanía unidas para la protección del medio ambiente.</p>
+      </div>
+      <nav class="footer-nav">
+        <h4>Páginas</h4>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Reportes</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p><svg fill="#ffffff" viewBox="-4 0 32 32" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12.649,31.760 C12.463,31.919 12.231,31.999 12.000,31.999 C11.769,31.999 11.537,31.919 11.351,31.760 C10.887,31.365 0.000,21.976 0.000,11.964 C0.000,5.363 5.383,-0.006 12.000,-0.006 C18.617,-0.006 24.000,5.363 24.000,11.964 C24.000,21.976 13.113,31.365 12.649,31.760 ZM12.000,1.989 C6.486,1.989 2.000,6.464 2.000,11.964 C2.000,19.724 9.687,27.493 12.000,29.654 C14.312,27.493 22.000,19.724 22.000,11.964 C22.000,6.464 17.514,1.989 12.000,1.989 ZM12.000,17.991 C8.691,17.991 6.000,15.306 6.000,12.006 C6.000,8.705 8.691,6.021 12.000,6.021 C15.309,6.021 18.000,8.705 18.000,12.006 C18.000,15.306 15.309,17.991 12.000,17.991 ZM12.000,8.016 C9.794,8.016 8.000,9.805 8.000,12.006 C8.000,14.206 9.794,15.996 12.000,15.996 C14.206,15.996 16.000,14.206 16.000,12.006 C16.000,9.805 14.206,8.016 12.000,8.016 Z"></path> </g></svg> Garzón, Huila - Colombia</p>
+        <p><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4.00655 7.93309C3.93421 9.84122 4.41713 13.0817 7.6677 16.3323C8.45191 17.1165 9.23553 17.7396 10 18.2327M5.53781 4.93723C6.93076 3.54428 9.15317 3.73144 10.0376 5.31617L10.6866 6.4791C11.2723 7.52858 11.0372 8.90532 10.1147 9.8278C10.1147 9.8278 10.1147 9.8278 10.1147 9.8278C10.1146 9.82792 8.99588 10.9468 11.0245 12.9755C13.0525 15.0035 14.1714 13.8861 14.1722 13.8853C14.1722 13.8853 14.1722 13.8853 14.1722 13.8853C15.0947 12.9628 16.4714 12.7277 17.5209 13.3134L18.6838 13.9624C20.2686 14.8468 20.4557 17.0692 19.0628 18.4622C18.2258 19.2992 17.2004 19.9505 16.0669 19.9934C15.2529 20.0243 14.1963 19.9541 13 19.6111" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"></path> </g></svg> +57 300 000 0000</p>
+        <p><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M2 12C2 8.22876 2 6.34315 3.17157 5.17157C4.34315 4 6.22876 4 10 4H14C17.7712 4 19.6569 4 20.8284 5.17157C22 6.34315 22 8.22876 22 12C22 15.7712 22 17.6569 20.8284 18.8284C19.6569 20 17.7712 20 14 20H10C6.22876 20 4.34315 20 3.17157 18.8284C2 17.6569 2 15.7712 2 12Z" stroke="#ffffff" stroke-width="1.5"></path> <path d="M6 8L8.1589 9.79908C9.99553 11.3296 10.9139 12.0949 12 12.0949C13.0861 12.0949 14.0045 11.3296 15.8411 9.79908L18 8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"></path> </g></svg> soporte@ecovoz.org</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 EcoVoz — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+</body>
+</html>
